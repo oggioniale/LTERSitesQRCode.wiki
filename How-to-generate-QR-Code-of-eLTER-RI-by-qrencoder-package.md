@@ -1,4 +1,6 @@
-## Introduction How to generate QRCode by [**qrencoder package**](https://github.com/hrbrmstr/qrencoder)? 
+## Introduction
+
+How to generate QRCode by [**qrencoder package**](https://github.com/hrbrmstr/qrencoder)? 
 
 This is a R Markdown notebook, when you execute code within the notebook, the results appear
 beneath the code.
