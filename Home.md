@@ -2,12 +2,7 @@ How to generate QR Code of eLTER-RI by qrencoder package
 ================
 Alessandro Oggioni - 27 April 2019
 
-  - [Data](#data)
-      - [LTER Networks](#lter-networks)
-      - [LTER Sites](#lter-sites)
-  - [QR Codes](#qr-codes)
-
-\#\#Introduction How to generate QRCode by [**qrencoder
+##Introduction How to generate QRCode by [**qrencoder
 package**](https://github.com/hrbrmstr/qrencoder)? This is a R Markdown
 notebook, when you execute code within the notebook, the results appear
 beneath the code.
