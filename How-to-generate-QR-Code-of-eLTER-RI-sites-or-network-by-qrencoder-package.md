@@ -31,7 +31,7 @@ DT::datatable(networksLTER)
 DT::datatable(sitesLTER)
 ```
 
-![](QRCodeGenerator_files/figure-gfm/LTER%20Sites%20DataTable-1.png)<!-- -->
+![](https://github.com/oggioniale/LTERSitesQRCode/QRCodeGenerator_files/figure-gfm/LTER%20Sites%20DataTable-1.png)<!-- -->
 
 ## QR Codes
 
