@@ -1,2 +1,2 @@
-****Welcome to the LTERSitesQRCode wiki!
+Welcome to the LTERSitesQRCode wiki!
 
